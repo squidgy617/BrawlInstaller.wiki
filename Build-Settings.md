@@ -1,4 +1,4 @@
-The **Settings** tab in BrawlInstaller allows you to configure a vast array of settings so that BrawlInstaller can properly understand your build. There are multiple tabs on this screen, each with different options. Settings must be configured for your build before you can utilize all the features that BrawlInstaller has to offer.
+The **Settings** tab in BrawlInstaller allows you to configure a vast array of settings so that BrawlInstaller can properly understand your build. There are multiple tabs on this screen, each with different options. Settings must be configured for your build before you can utilize all the features that BrawlInstaller has to offer. Build settings are stored in a `BrawlInstaller` file in your build on save, allowing you to maintain different settings per-build and to share your settings with others who might use your build.
 
 - [[General Settings]]
 - [[Cosmetic Settings]]
