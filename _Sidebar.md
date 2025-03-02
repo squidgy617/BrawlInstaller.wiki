@@ -1,0 +1,17 @@
+- [[Home]]
+- Documentation
+    - [[App Settings]]
+    - [[Build Settings]]
+        - [[General Settings]]
+        - [[Cosmetic Settings]]
+        - [[Fighter List]]
+    - [[Fighters]]
+        - [[Costumes and Cosmetics]]
+        - [[Files and Settings]]
+    - [[Stages]]
+    - [[Music]]
+    - [[Trophies]]
+- Guides
+    - [[Getting Started]]
+    - [[Installing a Fighter]]
+    - [[Adding a Costume]]
