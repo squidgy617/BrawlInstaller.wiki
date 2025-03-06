@@ -34,7 +34,7 @@ Once you've set your paths as desired, click the **Apply** button. If you get an
 
 ![image](https://github.com/user-attachments/assets/2d6b590e-2bec-49f9-b609-d7ba38820327)
 
-Once you're in the settings tab, you'll need to configure settings for your build. To do so, you should start by selecting a preset from the **Presets** dropdown at the bottom of the screen. Select the preset that most closely resembles your build.
+Once you're in the settings tab, you'll need to configure settings for your build. To do so, you should start by selecting a preset from the **Presets** dropdown at the bottom of the screen. Select the preset that most closely resembles your build and click **Apply**.
 
 If you're running an unmodified version of one of the builds that there's a preset for, you're already finished. Simply click the **Save** button to save your settings to your build, and the other tabs will become available to you. You can get started now.
 
