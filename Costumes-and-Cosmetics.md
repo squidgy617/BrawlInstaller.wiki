@@ -7,7 +7,7 @@ The **Costumes/Cosmetics** tab in the fighter editor allows you to edit everythi
 
 This section of the editor allows you to modify a fighter's costume list.
 
-- **Costumes** - A list of costumes associated with the fighter. You can add and remove costumes and adjust their positions with the buttons.
+- **Costumes** - A list of costumes associated with the fighter. You can add and remove costumes and adjust their positions with the buttons on the right. The buttons on the left let you move cosmetics between costumes.
 - **Costume ID** - The ID to associate with the costume. Only unused IDs are available to select. This determines what ID will be used for the PAC files associated with the costume, as well as the ID that will be used in the CSS slot config or masquerade file for the fighter.
 - **PAC Files** - PAC files associated with the selected costume. Add or remove files with the buttons, or click the magnifying glass button to look at textures within the selected PAC file. When saved, these PAC files will be included in the fighter folder.
 - **File Name** - This dictates the name of the selected PAC file. It includes a dropdown for the prefix of the file name, an editable dropdown for the suffix of the file name, and a label displaying what costume ID will be used for the file name. When the fighter is saved, the PAC file will be renamed to match this field. Only suffixes from the dropdown are allowed, and any containing `##` must have the symbols replaced with numbers instead.
