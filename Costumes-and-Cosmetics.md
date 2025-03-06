@@ -1,9 +1,9 @@
 The **Costumes/Cosmetics** tab in the fighter editor allows you to edit everything related to a fighter's costumes, cosmetics, and trophies.
 
-![image](https://github.com/user-attachments/assets/ef507c93-8954-4660-a2e1-f57e65b53498)
+![image](https://github.com/user-attachments/assets/429e846f-f738-4e07-8dea-d4fce894e328)
 
 # Costumes
-![image](https://github.com/user-attachments/assets/6d6b4446-2680-42f8-8bb7-faa6e887e3c4)
+![image](https://github.com/user-attachments/assets/644049a7-6357-42cb-82bb-e26f51f02296)
 
 This section of the editor allows you to modify a fighter's costume list.
 
