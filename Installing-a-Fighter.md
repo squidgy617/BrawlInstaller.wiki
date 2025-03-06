@@ -9,7 +9,7 @@ When you do so, you will be prompted to select a `.fighterpackage` file. You can
 You may be asked if you want to load the franchise icon included in the package. Look at the icon and make sure it is not one already used by a fighter in your build. If it is not, select "Yes", otherwise select "No".
 
 Your fighter package should be loaded into the fighter editor.
-![image](https://github.com/user-attachments/assets/28ba6f72-6581-43c3-b55e-527b81a6d36a)
+![image](https://github.com/user-attachments/assets/51799a22-7730-4bf7-8372-2694f613a9ad)
 
 Once the package is loaded, look through and see if there are any changes you need to make or cosmetics you need to add for your build.
 
