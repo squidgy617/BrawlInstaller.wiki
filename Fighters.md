@@ -1,6 +1,6 @@
 The **Fighters** tab is where you can manage fighters in your build. Here you can add, delete, or edit fighters and the costumes associated with them.
 
-![image](https://github.com/user-attachments/assets/58e0c07d-47d4-4f78-8eaf-3821f3c9aec1)
+![image](https://github.com/user-attachments/assets/6a9c988f-685a-402b-807a-dde1b1972cdc)
 
 # Fighter List
 ![image](https://github.com/user-attachments/assets/94ebaf7f-2003-4517-ba9b-43515ce6641b)
