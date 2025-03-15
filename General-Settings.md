@@ -1,6 +1,6 @@
 The general tab of settings is where you configure the main settings for BrawlInstaller's behavior. The following settings are available on this form:
 
-![image](https://github.com/user-attachments/assets/931462a8-9d4b-48ea-854b-717025152ce7)
+![image](https://github.com/user-attachments/assets/d4e7794a-fac5-46f4-a7db-0e430c32ecd8)
 
 ## Behavior
 - **Kirby Hat EX 1.5+** - Check this box if your build uses the Kirby hat EX system from P+Ex 1.5 and later. Most builds older than that will not use this. When this is checked, BrawlInstaller will load and install Kirby hat data for fighters when it is available.
@@ -53,6 +53,7 @@ The last section of the general tab contains various relative paths that BrawlIn
 - **Trophy BRRES Location** - The location where trophy BRRES files are stored. Used to update trophy models.
 - **Fighter Trophy Location** - The ASM file that controls what trophies are assigned to what fighters in Classic and All-Star mode. Used to assign trophies to fighters in these modes.
 - **SSE Trophy Module** - The .rel file that controls what trophies are assigned to what fighters in SSE mode. Used to assign trophies to fighters in SSE.
+- **Costume Swap Code File** - The file containing the code `Character/Costume Swapper REVAMP [MarioDox]`, if it is present in your build. Allows BrawlInstaller to assign alternate fighters to load when a specific costume is selected.
 - **Trophy Location** - The PAC file containing the main trophy list used by the game. Used to update trophies.
 - **Trophy Game Icons Location** - The BRRES containing the icons displayed next to the games a trophy appeared in in the trophy viewer. Used to display these icons when editing a trophy.
 - **Stage Table** - ASM file containing the main stage table used by your build. Used to load and update stages.
