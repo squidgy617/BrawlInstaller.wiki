@@ -1,9 +1,9 @@
 The **Costumes/Cosmetics** tab in the fighter editor allows you to edit everything related to a fighter's costumes, cosmetics, and trophies.
 
-![image](https://github.com/user-attachments/assets/429e846f-f738-4e07-8dea-d4fce894e328)
+![image](https://github.com/user-attachments/assets/d5a30fe2-b448-4688-bd31-c01f45e975b5)
 
 # Costumes
-![image](https://github.com/user-attachments/assets/644049a7-6357-42cb-82bb-e26f51f02296)
+![image](https://github.com/user-attachments/assets/d15bf071-51d1-4706-be97-eb39e32dc28a)
 
 This section of the editor allows you to modify a fighter's costume list.
 
@@ -12,6 +12,8 @@ This section of the editor allows you to modify a fighter's costume list.
 - **PAC Files** - PAC files associated with the selected costume. Add or remove files with the buttons, or click the magnifying glass button to look at textures within the selected PAC file. When saved, these PAC files will be included in the fighter folder.
 - **File Name** - This dictates the name of the selected PAC file. It includes a dropdown for the prefix of the file name, an editable dropdown for the suffix of the file name, and a label displaying what costume ID will be used for the file name. When the fighter is saved, the PAC file will be renamed to match this field. Only suffixes from the dropdown are allowed, and any containing `##` must have the symbols replaced with numbers instead.
 - **Color** - The internal color associated with the costume. Mainly used for team colors. When the fighter is saved, the CSS slot config or masquerade file will be updated with the selected color.
+- **Load Alt Fighter** - If your build has the setting "Costume Swap Code File" configured, you can enter a fighter ID in this dropdown to set an alternate file to be loaded when this costume is selected. If you do so, whenever the selected costume loads in-game, it will instead load an alternate fighter. If left blank, costume will load as normal.
+- **Alt Costume ID** - If this costume is configured to load an alternate fighter, you can specify which costume ID should be loaded for the alternate fighter in this field. If left blank, the ID of the currently-selected costume will be used.
 
 # Costume Cosmetics
 ![image](https://github.com/user-attachments/assets/679c5068-21f3-432a-ae2c-a5771785ad2e)
