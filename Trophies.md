@@ -1,6 +1,6 @@
 The **Trophies** tab is where you can manage trophies in your build. You can add, edit, or remove trophies.
 
-![image](https://github.com/user-attachments/assets/10110176-4187-44ff-849c-67ffbd5ac216)
+![image](https://github.com/user-attachments/assets/3bb14dd1-9e49-4173-878b-712260103aff)
 
 # Trophy List
 ![image](https://github.com/user-attachments/assets/b7272cb9-1a4e-42f0-b0c4-6cc9c5d68bee)
@@ -12,7 +12,7 @@ The trophy list on the left-hand side lets you manage trophies in the build.
 - **New** - Create a new trophy.
 
 # Trophy Editor
-![image](https://github.com/user-attachments/assets/b2558e38-b95b-44d0-a8c7-f05ffa3ab8e1)
+![image](https://github.com/user-attachments/assets/5c224bbf-4818-4194-8c12-096832df9cc2)
 
 The trophy editor lets you change the details of the loaded trophy.
 - **Name** - The name of the trophy within the internal trophy list.
@@ -28,5 +28,7 @@ The trophy editor lets you change the details of the loaded trophy.
     - **Icon** - The icon associated with the second game listed for this trophy in the trophy viewer.
 - **Series** - The series under which the trophy appears in the trophy gallery.
 - **Category** - The category under which the trophy appears in the trophy gallery.
-- **Thumbnail Image** - The image to use for the trophy's thumbnail in the gallery.
-- **HD Thumbnail Image** - The HD image to use for the trophy's thumbnail in the gallery.
+- **Thumbnail** - Under this section you can configure the cosmetics for your trophy.
+    - **Type** - The type of cosmetic to configure. For trophies, these options are for the trophy thumbnail (as seen in the trophy gallery) or the trophy figure (as seen in the trophy hoard).
+    - **Image** - The image to use for the selected cosmetic type.
+    - **HD Image** - The HD image to use for the selected cosmetic type.
