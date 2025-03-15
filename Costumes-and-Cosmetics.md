@@ -44,7 +44,7 @@ This section is for other cosmetics related to the fighter that are not internal
 - **HD Image** - The HD texture to use for this cosmetic. When the fighter is saved, old HD texture will be deleted and this one will be saved to specified HD texture location.
 
 # Trophies
-![image](https://github.com/user-attachments/assets/7970792a-e35c-4265-9c82-ef4c2fd25ffa)
+![image](https://github.com/user-attachments/assets/ea7f89af-c09c-4111-ac97-3ab0ff1c4b22)
 
 This section allows you to edit the trophies associated with the fighter.
 - **Type** - The type of trophy to modify. Current options are "Classic" for trophies used in Classic mode, and "All-Star" for trophies used in All-Star.
