@@ -9,7 +9,8 @@ This section allows you to configure the files associated with your fighter
 
 ### Files
 - **Pac Files** - PAC files associated with fighter that are not associated with a specific costume. When saved, these files will be included in the fighter folder.
-- **File Name** - File name to use for PAC file when saved. Dropdown allows you to select first part of file name, and textbox allows you to fill in anything you'd like appended to the name.
+- **File Name** - File name to use for PAC file when saved. Dropdown allows you to select first part of file name, and textbox allows you to fill in what should be appended to the name. The dropdown on the textbox lets you select between valid suffixes supported by the game. 
+    - If your build supports tag costumes, you can also enter `$` and type in a tag name. Upon save, the file name will be updated to a format that can be read by the game for tag costumes. If you then use the tag while playing as that fighter in-game, the PAC file should be loaded.
 - **Module** - Module to use for the fighter. When saved, this module will be renamed according to the module file name setting and saved to your module folder.
 - **Soundbank** - Soundbank to use for fighter. When saved, this will be renamed according to your settings.
     - **ID** - ID to use for installed soundbank. On save, fighter pac files will be updated to use the new ID. This field can only be edited if it is already set to a custom soundbank ID and your fighter has fighter attributes.
