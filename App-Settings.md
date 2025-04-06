@@ -6,6 +6,6 @@ To begin using BrawlInstaller, you must first configure the basic app settings. 
 - **HD Texture Path** - The directory containing HD textures for your build, assuming you are using a Dolphin build. This is usually located in `User/Load/Textures` depending on your Dolphin installation, and for Brawl the folder would typically be named `RSBE01`. This path must be filled in to have BrawlInstaller manage your HD textures.
 - **Modify HD Textures** - Check this box to allow BrawlInstaller to modify HD textures along with your build.
 - **Max Backups** - The maximum number of backups BrawlInstaller is allowed to keep.
-- **Restore...** - This button allows you to view any backups BrawlInstaller has created and restore them as desired.
+- **Restore...** - This button allows you to view any backups BrawlInstaller has created and restore them as desired. Note that BrawlInstaller backups only contain the files BrawlInstaller changed at that time, so restoring a backup will only restore those files from that time. Any other files that have been changed since the backup was created will not be affected.
 - **Version** - This field displays the current version of BrawlInstaller you have installed.
 - **Update...** - This button will check for updates to BrawlInstaller and, if there are any, prompt you to install them.
