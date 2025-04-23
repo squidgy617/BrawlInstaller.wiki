@@ -12,7 +12,7 @@ The list on the left-hand side lets you manage the tracklists in your build.
 - **New** - This button generates a new tracklist and loads it into the editor.
 
 # Editor
-![image](https://github.com/user-attachments/assets/77d4dd84-fd68-4f3e-890e-ce0237b3a4d7)
+![image](https://github.com/user-attachments/assets/3dd94971-dc99-43b7-b6b2-8367a8ea9c26)
 
 When a tracklist is loaded, the editor allows you to manage all aspects of it.
 - **Name** - The name of the tracklist. This is what the tracklist file will be named when it is saved.
@@ -27,4 +27,6 @@ When a tracklist is loaded, the editor allows you to manage all aspects of it.
 - **Song Switch** - This value determines if the song will change to a pinch track when certain conditions are met.
 - **Playback Controls** - If a song file is loaded, these controls will appear. Click `Play` to preview the selected song, and `Stop` to end it. Adjust the volume slider to adjust playback volume in the app.
 - **Delete** - The delete button in the bottom-left will delete the currently loaded tracklist.
+- **Actions (≡)** - Opens a dropdown with actions that you can perform on the loaded tracklist.
+    - **Align song IDs with fighter IDs** - Only enabled when a victory or credits theme tracklist is loaded. When clicked, songs in the tracklist will have their IDs automatically updated to associate them with fighter IDs instead of whatever IDs they are currently set to. Strongly recommended to use this before enabling the settings to use fighter IDs for victory/credits themes.
 - **Save** - The save button in the bottom-left saves changes to the currently loaded tracklist.
