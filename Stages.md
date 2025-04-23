@@ -8,6 +8,8 @@ The **Stages** tab is where you can manage stages in your build. Here you can ad
 The stage list lets you modify what stages appear in your build.
 - **All Stages** - On the left-hand side is a list of all stages in your build. You can load a stage into the editor from this list by double-clicking it or clicking the "Load" button. New stages will automatically be added to this list.
 - **Stage Lists** - On the right-hand side is a list of stage lists in your build. Select a stage list from the dropdown to populate it. Each tab of the stage list represents a page. You can move stages up and down the list and remove them with the buttons. You can hit the "Save" button to save your stage list changes also. Double-click an item in the list to load it into the editor.
+    - **Random Enabled** - If your stage list is loaded from an RSS file, this checkbox will appear when a stage is selected. Check it to enable the stage on random stage select.
+    - **Hazards Enabled** - If your stage list is loaded from an RSS file, this checkbox will appear when a stage is selected. Check it to enable hazards on the stage.
 - **Load** - Load the selected stage into the editor
 - **New** - Create a new stage
 
