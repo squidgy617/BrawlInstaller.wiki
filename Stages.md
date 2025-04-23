@@ -24,7 +24,7 @@ When a stage is loaded into the editor, you can edit it's cosmetics.
 - **HD Image** - HD texture to use for the cosmetic. On save, old HD texture will be deleted and new one will be installed to the cosmetic HD texture install location.
 
 # Stage Properties
-![image](https://github.com/user-attachments/assets/b96d9581-bf19-47cb-9011-d6667fea559c)
+![image](https://github.com/user-attachments/assets/bd7116c2-b96c-4cfc-bb12-f3a652ec4da6)
 
 Below the cosmetics section you can edit the properties of the stage.
 - **Name** - Name of stage to display on the random stage select screen. Only relevant if you are using Project+ 3.0.0 or later as a base.
@@ -47,6 +47,7 @@ Below the cosmetics section you can edit the properties of the stage.
         - **Bin File** - The stage builder `.bin` file to use for the list alt. Select a bin file with `...`. The file will be named according to what's displayed. You can enter a suffix for the file name in the textbox.
         - **Name** - The name to display on the stage alt list. Max 16 characters. On save, the bin file will be updated to use this name.
         - **Image** - The texture to use as a thumbnail to display on the stage alt list. On save, the bin file will be updated with this image.
+        - **HD Image** - The HD texture to use for the thumbnail. Only enabled if "Use RGBA8 for bin thumbnails" is enabled in build settings On save, this HD texture will be saved and associated with your bin thumbnail.
 
 # Substages
 ![image](https://github.com/user-attachments/assets/138ac4a3-5752-4f20-8d2e-92f6ca93469d)
