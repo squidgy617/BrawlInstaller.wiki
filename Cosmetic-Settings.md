@@ -1,6 +1,6 @@
 The cosmetic tab defines where cosmetics are stored in your build so BrawlInstaller can find them. Settings configured here are used by BrawlInstaller to both load and save cosmetics correctly. Cosmetics not defined in these settings will not be loaded or saved when changes are made to your build.
 
-![image](https://github.com/user-attachments/assets/a2ad441e-84c0-4b09-a86f-a07d237aae42)
+![image](https://github.com/user-attachments/assets/b93a9747-f4f2-413f-af7b-43581c6dc164)
 
 ## Definitions
 ![image](https://github.com/user-attachments/assets/708d059b-ff32-4731-a904-2dc384e026d8)
@@ -11,7 +11,7 @@ The definitions section of this form lets you create rulesets for cosmetics in y
 - **Definitions** - The listbox below the two dropdowns contains a list of definitions. These definitions specify rules on how the cosmetics are used. Generally, for each location you want to install cosmetics to, you should create a definition. You can add or remove definitions with the `+` and `-` buttons, or duplicate an existing one with the clipboard button.
 
 ## Texture Settings
-![image](https://github.com/user-attachments/assets/e7fc784a-b310-4954-9975-d8f7aaffa059)
+![image](https://github.com/user-attachments/assets/da203f39-4846-4ed9-9fc0-6b1d02a95fff)
 
 This section lets you specify the settings for textures associated with the cosmetic.
 - **Install Location** - The file or folder where the textures are located. Usually a `.pac` or `.brres` file, or a folder if each cosmetic gets it's own `.brres`. This is where the program will look to load and install cosmetics.
@@ -31,6 +31,7 @@ This section lets you specify the settings for textures associated with the cosm
 - **File Type** - The file type for BRRESes associated with the textures.
 - **Use First Image Only** - If checked, when a set of textures are installed to this location, only the first texture in the set will be installed, even if there are multiple textures specified for the type and style. For example, use if you want to only install one cosmetic per-character to a location when that cosmetic is otherwise usually per-costume.
 - **Create new folder for HD textures** - When checked, new HD textures will be placed in their own subfolder within the "HD Image Path". This is only useful for fighter cosmetics. Subfolder will use the fighter's name.
+- **Import Textures** - When checked, textures will be imported when cosmetics of this type and style are changed. If unchecked, textures will not be imported. Useful if you want to define a cosmetic type only for altering PAT0 animations.
 - **Create Separate Files for Each Image** - When checked, cosmetics installed to this location will each be placed in their own file instead of all stored in one. Used for BPs in most builds.
 - **Use other style if not available** - If checked, when loading a fighter package, if a cosmetic of this style is not included in the package, cosmetics will be copied from another style of the same cosmetic type instead. Useful if you have a style your build requires but that you don't expect to be included in all fighter packages, or for styles that usually match each other but not always.
 - **Required** - If checked, users will be warned when installing a fighter/stage that is missing cosmetics of this type and style.
