@@ -1,6 +1,6 @@
 The cosmetic tab defines where cosmetics are stored in your build so BrawlInstaller can find them. Settings configured here are used by BrawlInstaller to both load and save cosmetics correctly. Cosmetics not defined in these settings will not be loaded or saved when changes are made to your build.
 
-![image](https://github.com/user-attachments/assets/b93a9747-f4f2-413f-af7b-43581c6dc164)
+![image](https://github.com/user-attachments/assets/0fd563f3-6755-472c-9a6d-a97bf7aa061a)
 
 ## Definitions
 ![image](https://github.com/user-attachments/assets/708d059b-ff32-4731-a904-2dc384e026d8)
@@ -39,13 +39,14 @@ This section lets you specify the settings for textures associated with the cosm
 - **Enabled** - If checked, cosmetics from this location will be loaded and updated. If unchecked, they will not, meaning they will remain untouched.
 
 ## PAT0 Settings
-![image](https://github.com/user-attachments/assets/d4283a25-0c76-4a25-ae75-5689d31ffe40)
+![image](https://github.com/user-attachments/assets/3476b5ee-f847-49cc-9ae0-5e2b955736ff)
 
 This section lets you specify the settings for texture pattern (PAT0) animations associated with the cosmetic. Animations use the same ID type as the textures, but they are used for the frame index instead of the texture name.
 - **Paths** - A list of texture pattern animation nodes in the build associated with the textures. Add or remove with `+` or `-` and select the animation node with `...`.
+- **ID Type** - The type of ID to use when calculating the frame index.
 - **ID Multiplier** - How much to multiply the ID associated with the cosmetic by when using it for the frame index.
 - **ID Offset** - Added to the ID when using it for the frame index. Added after multiplier is applied.
 - **Frames Per Image** - How many frames of animation each texture gets within the animation.
-- **Copy from Cosmetic Settings** - When checked, the ID multiplier and offset are copied from the texture settings rather than specified on their own.
+- **Copy from Cosmetic Settings** - When checked, the ID type, multiplier, and offset are copied from the texture settings rather than specified on their own.
 - **Create terminator frames** - When checked, any time a frame is added to this animation, a buffer frame will be created (if necessary) to prevent other stages/fighters from displaying the wrong cosmetic. Useful if it's an animation that should only show for certain fighters/stages and not others.
 - **Normalize texture IDs** - When checked, whenever this animation is updated, all textures associated with frames within the animation will be renamed so that their IDs match the associated frame indexes. For example, if the frame has a frame index of 100, but the texture associated has an ID of 50, the texture will be renamed to use an ID of 100.
