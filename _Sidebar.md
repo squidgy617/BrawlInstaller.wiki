@@ -11,6 +11,7 @@
     - [[Stages]]
     - [[Music]]
     - [[Trophies]]
+    - [[Files]]
 - Guides
     - [[Getting Started]]
     - [[Installing a Fighter]]
