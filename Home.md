@@ -14,3 +14,4 @@ If you're interested, you can also join the [BrawlInstaller Discord server](http
 - [[Stages]]
 - [[Music]]
 - [[Trophies]]
+- [[Files]]
