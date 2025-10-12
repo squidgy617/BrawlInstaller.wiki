@@ -36,6 +36,7 @@ The general tab of settings is where you configure the main settings for BrawlIn
 The last section of the general tab contains various relative paths that BrawlInstaller uses to determine where certain files go. All of these paths can be selected by clicking the adjacent `...` button or cleared with the `X` button. Some files also have a "Table Label" field, which is used for files that contain ASM tables to specify which label to search for to find the table. Other files may have a "Node Path" field, which is used to select the node that relevant changes are made to within the file.
 - **Fighter Files** - The directory containing fighter files in your build. Used by BrawlInstaller to save and load fighter PAC files.
 - **BrawlEx Folder** - The BrawlEx directory of your build. Used by BrawlInstaller to locate character information if your build is an Ex build.
+- **ExConfigs File** - The PAC file containing EX configs for your build. Some builds such as REX use this instead of separate ex configs. Used by BrawlInstaller to locate character information if your build supports it.
 - **Masquerade Folder** - The folder containing masquerade files for fighters, used by Project+. Not generally used for Ex builds.
 - **Module Folder** - The folder containing modules used by your build. This is used by BrawlInstaller to load and update modules.
 - **Stage Slot Folder** - The folder containing stage slot `.asl` files in your build. Used by BrawlInstaller to load and update stages.
