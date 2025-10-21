@@ -68,7 +68,7 @@ Various attributes that are usually controlled by fighter's ex configs are locat
 ### Custom Physics Modifiers
 <img width="329" height="153" alt="image" src="https://github.com/user-attachments/assets/f49e821d-8f28-41ed-a098-34d5d1f3e7a7" />
 
-Expand this section to display all custom physics modifiers defined for the fighter. Modifiers are saved to the table defined in the "Physics Data File" setting.
+Expand this section to display all custom physics modifiers defined for the fighter. Modifiers are saved to the table defined in the "Physics Data File" setting. The `-` button next to an entry can be used to remove it, while the `+` button at the bottom can be used to add a new entry.
 - **IC-Basic** - The IC-Basic to be modified.
 - **Action** - The action or subaction in which the IC-Basic should get modified.
 - **Value** - The value to change the IC-Basic to.
