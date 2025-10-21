@@ -13,9 +13,11 @@ This section allows you to configure the files associated with your fighter
     - If your build supports tag costumes, you can also enter `$` and type in a tag name. Upon save, the file name will be updated to a format that can be read by the game for tag costumes. If you then use the tag while playing as that fighter in-game, the PAC file should be loaded.
 - **Module** - Module to use for the fighter. When saved, this module will be renamed according to the module file name setting and saved to your module folder.
 - **Soundbank** - Soundbank to use for fighter. When saved, this will be renamed according to your settings.
-    - **ID** - ID to use for installed soundbank. On save, fighter pac files will be updated to use the new ID. This field can only be edited if it is already set to a custom soundbank ID and your fighter has fighter attributes.
+    - **Current ID** - ID currently used for fighter's soundbank. On save, fighter pac files will be updated to change all references to this ID to the value in the "New ID" field. This field can only be edited if it is already set to a custom soundbank ID and your fighter has fighter attributes.
+    - **New ID** - ID to use for installed soundbank. On save, fighter pac files will be updated to use the new ID. This field can only be edited if it is already set to a custom soundbank ID and your fighter has fighter attributes.
 - **Kirby Soundbank** - Soundbank to use for fighter's Kirby hat. When saved, this will be renamed according to your settings.
-    - **ID** -  ID to use for installed soundbank. On save, Kirby hat pac files will be updated to use the new ID. This field can only be edited if it is already set to a custom soundbank ID and your fighter has fighter attributes.
+    - **Current ID** - ID currently used for fighter's Kirby hat soundbank. On save, Kirby hat pac files will be updated to change all references to this ID to the value in the "New ID" field. This field can only be edited if it is already set to a custom soundbank ID and your fighter has fighter attributes.
+    - **New ID** -  ID to use for installed soundbank. On save, Kirby hat pac files will be updated to use the new ID. This field can only be edited if it is already set to a custom soundbank ID and your fighter has fighter attributes.
 - **Classic Intro** - Classic intro to use for your fighter. When saved, this file will be renamed, as will textures and models inside, based on your fighter's IDs.
 - **Ending PAC Files** - Ending PAC files for Classic and All-Star mode. When saved, these files will be renamed, as will textures and models inside, based on your fighter's ending ID.
 - **Ending Movie** - The ending movie to use for Classic/All-Star mode for your fighter. On save, this file will be renamed with your fighter's name.
@@ -48,8 +50,10 @@ This section allows you to modify various settings for the fighter.
 - **Module Name** - Name of module associated with fighter. This field is only editable if the fighter has fighter attributes.
 - **Internal Name** - Internal name of fighter. This field is only editable if the fighter has fighter attributes.
 - **Display Name** - Display name for fighter in-game. Used on results screen. This field is only editable if the fighter has cosmetic attributes.
-- **Effect PAC** - Effect PAC used by fighter. On save, fighter PAC files will automatically be updated to use the new Effect.pac, although traces/sword trails can only be updated if you are switching from one custom Effect.pac to another.
-- **Kirby Effect PAC** - Effect PAC used by fighter's Kirby hat. On save, Kirby hat PAC files will automatically be updated to use the new Effect.pac, although traces/sword trails can only be updated if you are switching from one custom Effect.pac to another.
+- **Current Effect PAC** - Effect PAC currently used by fighter. On save, fighter PAC files will be automatically updated to change all references to this Effect PAC to the value in the "New Effect PAC" field.
+- **New Effect PAC** - Effect PAC to use for fighter. On save, fighter PAC files will automatically be updated to use the new Effect.pac, although traces/sword trails can only be updated if you are switching from one custom Effect.pac to another.
+- **Current Kirby Effect PAC** - Effect PAC currently used by fighter Kirby hat. On save, Kirby hat PAC files will be automatically updated to change all references to this Effect PAC to the value in the "New Kirby Effect PAC" field.
+- **New Kirby Effect PAC** - Effect PAC used by fighter's Kirby hat. On save, Kirby hat PAC files will automatically be updated to use the new Effect.pac, although traces/sword trails can only be updated if you are switching from one custom Effect.pac to another.
 - **Kirby Hat Data** - Kirby hat data to use for fighter. This field only does anything if your build uses the Kirby Hat EX system from P+Ex 1.5 and later. You can import an XML file exported from lavaKirbyHatManager V2 for this. On save, this data is saved into the ft_kirby.rel module.
 - **Kirby Hat Load Type** - How Kirby hats are loaded for the fighter. Select "None" if fighter does not have a Kirby hat, "Single" if they use the same hat for all costumes, and "PerColor" otherwise. This updates a field in the fighter's fighter config. Can only be edited if fighter has fighter attributes.
 - **Throw Release Point** - Throw release point X and Y values for fighter. On save, values are stored in throw release table, if it exists.
@@ -60,6 +64,15 @@ This section allows you to modify various settings for the fighter.
 
 ### Attributes
 Various attributes that are usually controlled by fighter's ex configs are located here. If the fighter does not have an ex config, attributes will not be loaded, but you can generate them by clicking the "Generate" button. If attributes are generated, they will be saved as a new ex config when the fighter is saved. Alternatively, you can load attributes from ex configs using the "Import Configs" button.
+
+### Custom Physics Modifiers
+<img width="329" height="153" alt="image" src="https://github.com/user-attachments/assets/f49e821d-8f28-41ed-a098-34d5d1f3e7a7" />
+
+Expand this section to display all custom physics modifiers defined for the fighter. Modifiers are saved to the table defined in the "Physics Data File" setting.
+- **IC-Basic** - The IC-Basic to be modified.
+- **Action** - The action or subaction in which the IC-Basic should get modified.
+- **Value** - The value to change the IC-Basic to.
+- **Comment** - Comment to be displayed next to the generated code.
 
 ### Clone-Specific Settings
 This section contains settings that are specific to clones of certain characters, generally pertaining to specific codes that perform specialized fixes for those fighters.
