@@ -3,7 +3,7 @@ The **Files/Settings** tab in the fighter editor allows you to configure the var
 ![image](https://github.com/user-attachments/assets/da5c292d-323b-46ec-bcc9-7cbbc78b9ffd)
 
 # Fighter Files
-![image](https://github.com/user-attachments/assets/65889db4-8bc0-468c-bd0e-d4b523bab8ba)
+<img width="571" height="567" alt="image" src="https://github.com/user-attachments/assets/e00e4180-0657-4295-abff-12d30ec9a5b0" />
 
 This section allows you to configure the files associated with your fighter
 
@@ -29,6 +29,7 @@ Both victory and credits themes have the same fields. Victory themes can only be
 - **Path** - Path to save theme to within build. On save, file will be renamed and put in the correct folder to match this.
 - **File Box** - Select a .brstm file to use for your theme. File will be renamed according to the path field. File will only be installed if a custom ID (above 0xF000) is used.
 - **ID** - ID to use for theme. By default, filled in with custom ID (0xF000). If ID is below the custom ID, program will assume you want a vBrawl track, so no song files will be installed. If you use 0xF000 or greater, song files will be installed and the first available custom ID will be used in the event of a conflict.
+- **Share tracklist entry?** - When enabled, any tracklist entry with a matching ID will be reused by this fighter, rather than a new entry being created.
 
 ### Alternate Files
 ![image](https://github.com/user-attachments/assets/8e6c0eb6-128b-4a29-8919-665459214a55)
