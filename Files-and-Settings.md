@@ -29,7 +29,7 @@ Both victory and credits themes have the same fields. Victory themes can only be
 - **Path** - Path to save theme to within build. On save, file will be renamed and put in the correct folder to match this.
 - **File Box** - Select a .brstm file to use for your theme. File will be renamed according to the path field. File will only be installed if a custom ID (above 0xF000) is used.
 - **ID** - ID to use for theme. By default, filled in with custom ID (0xF000). If ID is below the custom ID, program will assume you want a vBrawl track, so no song files will be installed. If you use 0xF000 or greater, song files will be installed and the first available custom ID will be used in the event of a conflict.
-- **Share tracklist entry?** - When enabled, any tracklist entry with a matching ID will be reused by this fighter, rather than a new entry being created.
+- **Share tracklist entry?** - When enabled, if the song ID matches any song already present in the tracklist, the fighter's song details will replace the existing tracklist entry instead of generating a new one, allowing multiple fighters to share one tracklist entry.
 
 ### Alternate Files
 ![image](https://github.com/user-attachments/assets/8e6c0eb6-128b-4a29-8919-665459214a55)
