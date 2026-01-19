@@ -6,7 +6,8 @@ The **Settings** tab in BrawlInstaller allows you to configure a vast array of s
 
 In addition to the different tabs, there are a few different controls at the top and bottom of the settings form.
 
-![image](https://github.com/user-attachments/assets/e4e10117-5501-4a72-9655-6f21e999d13e)
+<img width="219" height="25" alt="image" src="https://github.com/user-attachments/assets/b2d0e26f-041e-470b-aa64-d7ab5471b14d" />
+<img width="137" height="25" alt="image" src="https://github.com/user-attachments/assets/9c99ed9e-b3eb-4454-8be8-c840fab93302" />
 
 - **Presets** - Located at the top of the screen, list of preset settings options. Select an option and hit "Apply" to apply as your settings.
 - **Reset** - Click this button to reset all unsaved changes.
