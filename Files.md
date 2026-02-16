@@ -1,6 +1,6 @@
 The **Files** tab lets you compare files, generate patches from the changes between them, and then apply those patches to any BrawlLib-compatible files.
 
-![image](https://github.com/user-attachments/assets/61cde0e1-d891-4456-aa77-3c5354892339)
+<img width="933" height="379" alt="image" src="https://github.com/user-attachments/assets/41edfefc-1f35-47fd-8797-31a7da0d8df1" />
 
 # Compare Files
 ![image](https://github.com/user-attachments/assets/a894f0d0-7499-4d5b-9127-7e07a73499fd)
@@ -33,6 +33,25 @@ After comparing two files or opening a file patch, the changes between the two f
     - **Apply to Target** - When clicked, applies all enabled changes in the change list to the target file. When changes are applied, any nodes that show as `Altered` or `Added` will search for a matching node in the file, and if one is found, the existing node will be replaced with them. If a match cannot be found, however, the node will be added instead. If a node shows as `Removed`, it will search for a match and if it is found the matching node will be removed from the file. If you select the `Force Add` option on a node, it will be added even if a match is found for that node.
 
 Note that all of the information displayed on this form is based on the patch at the time of creation. If you've opened an `.fpatch` file, it does not display the differences between the patch and your target file. That means that if a node shows as `Altered`, for example, it doesn't mean the node is actually different between your file and the patch, just that the nodes were different between the left file and the right file that were used to create the patch. The form shows you exactly what the patch contains regardless of the file you are applying it to.
+
+# Build Patches
+<img width="426" height="363" alt="image" src="https://github.com/user-attachments/assets/07450518-c2eb-4918-bb72-13a21a5858a5" />
+
+Build patches allow you to search a build for relevant files and patch them if they're found. They also allow you to supply files that can be used if a match is not found or to always be installed.
+
+The main purpose of build patches is to provide a way to package mods that make changes to multiple files in a build without requiring users to replace entire files in their build. This means they can install your mod while retaining any changes they've already made to BrawlCrate-compatible files that your mod makes changes to. This can be useful for menu mods, Subspace Emissary mods, or really any mod that would otherwise require manually editing files in BrawlCrate. By utilizing file and build patches, you can package virtually any mod in an easy-to-install format.
+
+Build patches can also be included with fighter packages to be installed alongside them.
+
+The following fields are present on the build patch configuration form:
+- **Build Patch Entry List** - A list of all entries included in the build patch. When an entry is selected, controls appear to configure it. The `+` and `-` buttons on the side let you add or remove entries.
+- **Browse...** - The browse button allows you to browse to an existing `.bpatch` file and load it into the editor.
+- **Path** - Configures the relative path to the target file for the currently selected build patch entry. This is the location in a build where the file that is to be patched or replaced can be found, starting at the root of the build. For example, if you are trying to patch or replace the file `sc_selcharacter.pac` in Project+, you would set this field to `pf\menu2\sc_selcharacter.pac`. When the build patch is installed, this entry will search for the file at this location.
+- **Patch File** - The `.fpatch` to install if the file in the `Path` filed is found. If it is found, this patch will be applied to the file automatically just like applying a regular file patch.
+- **File** - If the file in the `Path` field cannot be found, or if the `Patch File` field is left empty, this file will be installed instead at the location specified in the `Path` field. If this file is meant to be a backup in the former case, it is recommended to set this file to an already patched version of the file you would like to otherwise patch. If you do not expect the file to already exist in a user's build, you may just supply this file without a patch.
+- **Overwrite file if it exists** - If this is selected, then if the `Patch File` field is empty and the `File` field is filled in, the file at the location specified in the Path field will be completely replaced with the supplied file. The main purpose of this is if you have files that cannot be read by BrawlCrate, and thus cannot be patched, but that you wish to update in the build when installed.
+- **Save as...** - When clicked, prompts you to select a location to save your configuration as a `.bpatch` file, which can be shared or applied to a build later.
+- **Apply to Build** - Applies the currently loaded build patch to your build. Only available if build path is configured.
 
 # How does it work?
 <details>
