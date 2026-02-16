@@ -1,9 +1,9 @@
 The **Files/Settings** tab in the fighter editor allows you to configure the various files and settings associated with a fighter.
 
-![image](https://github.com/user-attachments/assets/da5c292d-323b-46ec-bcc9-7cbbc78b9ffd)
+<img width="1185" height="727" alt="image" src="https://github.com/user-attachments/assets/d59eabe1-7055-40fa-81f2-23cf11d6568d" />
 
 # Fighter Files
-<img width="571" height="567" alt="image" src="https://github.com/user-attachments/assets/e00e4180-0657-4295-abff-12d30ec9a5b0" />
+<img width="571" height="718" alt="image" src="https://github.com/user-attachments/assets/fd53c45a-9b74-48a9-9512-f8fc213dd59e" />
 
 This section allows you to configure the files associated with your fighter
 
@@ -30,6 +30,12 @@ Both victory and credits themes have the same fields. Victory themes can only be
 - **File Box** - Select a .brstm file to use for your theme. File will be renamed according to the path field. File will only be installed if a custom ID (above 0xF000) is used.
 - **ID** - ID to use for theme. By default, filled in with custom ID (0xF000). If ID is below the custom ID, program will assume you want a vBrawl track, so no song files will be installed. If you use 0xF000 or greater, song files will be installed and the first available custom ID will be used in the event of a conflict.
 - **Share tracklist entry?** - When enabled, if the song ID matches any song already present in the tracklist, the fighter's song details will replace the existing tracklist entry instead of generating a new one, allowing multiple fighters to share one tracklist entry.
+
+### Build Patches
+[Build patches](https://github.com/squidgy617/BrawlInstaller/wiki/Files#build-patches) can be included with your fighter package. When the fighter is installed, users will be asked which build patches they want to install with it.
+- **Build Patch List** - On the left-side of the section is a list of the build patches included in the package. The `+` and `-` buttons can be used to add or remove patches from the list.
+- **Name** - The name of the selected build patch. This will be displayed to users installing the fighter package when they are prompted to select which build patches to apply.
+- **Description** - The description of the selected build patch. Users installing the fighter will be able to view this description as a tooltip when hovering over the option during installation.
 
 ### Alternate Files
 ![image](https://github.com/user-attachments/assets/8e6c0eb6-128b-4a29-8919-665459214a55)
