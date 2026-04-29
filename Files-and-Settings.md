@@ -81,6 +81,15 @@ Expand this section to display all custom physics modifiers defined for the figh
 - **Value** - The value to change the IC-Basic to.
 - **Comment** - Comment to be displayed next to the generated code.
 
+### Victory Camera Modifiers
+<img width="349" height="370" alt="image" src="https://github.com/user-attachments/assets/0eb40e57-6fcf-4ded-9d52-7dfb81f8f9a1" />
+
+Expand this section to display all victory camera modifiers defined for a fighter. Modifiers are saved to the table defined in the "Victory Camera Data File" setting. The `-` button next to an entry can be used to remove it, while the `+` button at the bottom can be used to add a new entry.
+- **Win ID** - The win ID to be modified.
+- **Scene ID 1** - The first scene ID to use.
+- **Scene ID 2** - The second scene ID to use.
+- **Comment** - Comment to be displayed next to the generated code.
+
 ### Clone-Specific Settings
 This section contains settings that are specific to clones of certain characters, generally pertaining to specific codes that perform specialized fixes for those fighters.
 
