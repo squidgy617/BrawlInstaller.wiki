@@ -77,3 +77,4 @@ The last section of the general tab contains various relative paths that BrawlIn
 - **SlotEx Table** - ASM file containing table that specifies slots for fighters who have multiple characters in one slot such as Pokemon Trainer or the alloys. Used to load and update these values for fighters.
 - **DLC Table File** - ASM file containing the code `Extra Fighters on Random Select [GeraRReal]`. Used to add bonus fighters that are hidden behind the random option on CSS.
 - **Physics Data File** - ASM file containing custom physics modifiers for fighters. Used to manage these physics modifiers for each fighter.
+- **Victory Camera Data File** - ASM file containing the code `Victory Camera Modifier Engine [DukeItOut]`. Used to manage custom victory camera behavior for fighters.
