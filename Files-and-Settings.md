@@ -3,7 +3,7 @@ The **Files/Settings** tab in the fighter editor allows you to configure the var
 <img width="1185" alt="image" src="https://github.com/user-attachments/assets/d59eabe1-7055-40fa-81f2-23cf11d6568d" />
 
 # Fighter Files
-<img width="571" height="718" alt="image" src="https://github.com/user-attachments/assets/fd53c45a-9b74-48a9-9512-f8fc213dd59e" />
+<img width="571" alt="image" src="https://github.com/user-attachments/assets/fd53c45a-9b74-48a9-9512-f8fc213dd59e" />
 
 This section allows you to configure the files associated with your fighter
 
@@ -73,7 +73,7 @@ This section allows you to modify various settings for the fighter.
 Various attributes that are usually controlled by fighter's ex configs are located here. If the fighter does not have an ex config, attributes will not be loaded, but you can generate them by clicking the "Generate" button. If attributes are generated, they will be saved as a new ex config when the fighter is saved. Alternatively, you can load attributes from ex configs using the "Import Configs" button.
 
 ### Custom Physics Modifiers
-<img width="329" height="153" alt="image" src="https://github.com/user-attachments/assets/f49e821d-8f28-41ed-a098-34d5d1f3e7a7" />
+<img width="329" alt="image" src="https://github.com/user-attachments/assets/f49e821d-8f28-41ed-a098-34d5d1f3e7a7" />
 
 Expand this section to display all custom physics modifiers defined for the fighter. Modifiers are saved to the table defined in the "Physics Data File" setting. The `-` button next to an entry can be used to remove it, while the `+` button at the bottom can be used to add a new entry.
 - **IC-Basic** - The IC-Basic to be modified.
@@ -82,7 +82,7 @@ Expand this section to display all custom physics modifiers defined for the figh
 - **Comment** - Comment to be displayed next to the generated code.
 
 ### Victory Camera Modifiers
-<img width="349" height="370" alt="image" src="https://github.com/user-attachments/assets/0eb40e57-6fcf-4ded-9d52-7dfb81f8f9a1" />
+<img width="349" alt="image" src="https://github.com/user-attachments/assets/0eb40e57-6fcf-4ded-9d52-7dfb81f8f9a1" />
 
 Expand this section to display all victory camera modifiers defined for a fighter. Modifiers are saved to the table defined in the "Victory Camera Data File" setting. The `-` button next to an entry can be used to remove it, while the `+` button at the bottom can be used to add a new entry.
 - **Win ID** - The win ID to be modified.
