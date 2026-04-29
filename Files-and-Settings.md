@@ -1,6 +1,6 @@
 The **Files/Settings** tab in the fighter editor allows you to configure the various files and settings associated with a fighter.
 
-<img width="1185" height="727" alt="image" src="https://github.com/user-attachments/assets/d59eabe1-7055-40fa-81f2-23cf11d6568d" />
+<img width="1185" alt="image" src="https://github.com/user-attachments/assets/d59eabe1-7055-40fa-81f2-23cf11d6568d" />
 
 # Fighter Files
 <img width="571" height="718" alt="image" src="https://github.com/user-attachments/assets/fd53c45a-9b74-48a9-9512-f8fc213dd59e" />
