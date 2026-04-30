@@ -70,6 +70,7 @@ The last section of the general tab contains various relative paths that BrawlIn
 - **SSE Trophy Module** - The .rel file that controls what trophies are assigned to what fighters in SSE mode. Used to assign trophies to fighters in SSE.
 - **RSS Settings File** - The ASM file that dictates settings for the RSS screen. Usually `Random.asm`. Used by BrawlInstaller to determine where random stage names are located.
 - **Costume Swap Code File** - The file containing the code `Character/Costume Swapper REVAMP [MarioDox]`, if it is present in your build. Allows BrawlInstaller to assign alternate fighters to load when a specific costume is selected.
+- **Slippery Walk Code File** - The file containing the code `Slippery Walk Animation Speed Change [DukeItOut]`. Used to alter slippery walking and dash behavior for fighters.
 - **Trophy Location** - The PAC file containing the main trophy list used by the game. Used to update trophies.
 - **Trophy Game Icons Location** - The BRRES containing the icons displayed next to the games a trophy appeared in in the trophy viewer. Used to display these icons when editing a trophy.
 - **Stage Table** - ASM or RSS file containing the main stage table used by your build. Used to load and update stages.
