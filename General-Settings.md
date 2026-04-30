@@ -1,6 +1,6 @@
 The general tab of settings is where you configure the main settings for BrawlInstaller's behavior. The following settings are available on this form:
 
-![image](https://github.com/user-attachments/assets/a01ee44a-4fdf-4562-89e6-8e4c32cac15e)
+<img width="1907" alt="image" src="https://github.com/user-attachments/assets/22ec696a-a019-442e-afee-7edcd4a07448" />
 
 ## Behavior
 - **Kirby Hat EX 1.5+** - Check this box if your build uses the Kirby hat EX system from P+Ex 1.5 and later. Most builds older than that will not use this. When this is checked, BrawlInstaller will load and install Kirby hat data for fighters when it is available.
@@ -27,9 +27,13 @@ The general tab of settings is where you configure the main settings for BrawlIn
 - **Roster Files** - This listbox should contain all of the roster files in your build, such as `CSSRoster.dat` in P+Ex or `css.bx` in REMIX. Add new rosters with the `+` button and remove an entry with `-`. These rosters appear as options available in the stage manager.
     - **Always add new characters** - When checked, whenever you install a new character, it will be automatically added to the roster.
 - **Code Files** - This listbox should contain all of the files containing Gecko or ASM code that you want to be compiled when code changes are made. For most builds, this will include `RSBE01.txt`, `BOOST.txt`, `NETPLAY.txt`, and `NETBOOST.txt`. For builds that use the stage list looter system, this will also include those stage list files. Add entries with `+` and remove them with `-`.
-- **Random Stage Name Locations** - This listbox should contain any files that hold names used on the random stage select screen. Only for Project+ 3.0.0 and up. Add entries with `+` and remove with `-`. BrawlInstaller will use this to find random stage names and upate them when editing stages.
+- **Random Stage Name Locations** - This listbox should contain any files that hold names used on the random stage select screen. Only for Project+ 3.0.0 and up. Add entries with `+` and remove with `-`. BrawlInstaller will use this to find random stage names and update them when editing stages.
     - **Path** - The path to the file holding the names. Select with `...`.
     - **Node Path** - The node within the file that contains the names. Select with `...`. Must be an MSBin node.
+    - **Extension** - The extension used by the file containing the names.
+- **STGRESULT Files** - This listbox should contain all STGRESULT files that you want to be modified when a custom victory camera is installed. Add entries with `+` and remove with `-`. BrawlInstaller will use this to find victory camera scene data and update it when editing fighters.
+    - **Path** - The path to the file holding the scene datas. Select with `...`.
+    - **Node Path** - The node within the file that contains the scene datas. Select with `...`. Must be an ARC node.
     - **Extension** - The extension used by the file containing the names.
 
 ## File Paths
