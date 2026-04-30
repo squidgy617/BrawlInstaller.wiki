@@ -1,6 +1,6 @@
 The **Files/Settings** tab in the fighter editor allows you to configure the various files and settings associated with a fighter.
 
-<img width="1185" alt="image" src="https://github.com/user-attachments/assets/d59eabe1-7055-40fa-81f2-23cf11d6568d" />
+<img width="1192" alt="image" src="https://github.com/user-attachments/assets/2c7b05ae-6771-4a7f-bf74-dac78709e007" />
 
 # Fighter Files
 <img width="571" alt="image" src="https://github.com/user-attachments/assets/fd53c45a-9b74-48a9-9512-f8fc213dd59e" />
@@ -47,7 +47,7 @@ Expand this field to specify alternate files for your fighter. Mainly used for f
 - **File** - The file to use for this entry. When the fighter is saved and this entry is selected, the file in this box will be used in place of the file normally included with the fighter.
 
 # Fighter Settings
-![image](https://github.com/user-attachments/assets/ba8c74c0-1bce-49a9-89f4-92e29798fae4)
+<img width="618" alt="image" src="https://github.com/user-attachments/assets/6494759c-2086-4839-9f06-b593e0cb3f6c" />
 
 This section allows you to modify various settings for the fighter.
 
@@ -67,6 +67,8 @@ This section allows you to modify various settings for the fighter.
 - **L-Load ID** - ID of fighter to use as an L-Load for this fighter. If you don't wish to use an L-Load, use the same ID as your fighter. On save, updates the L-Load table, if it exists.
 - **SSE Unlock ID** - The door ID to use for unlocking the fighter in SSE mode. Only does anything if build uses Subspace Ex. On save, updates the SSE module to use the specified door ID for your fighter.
 - **SSE Subcharacter ID** - The ID to use as a sub-character for this fighter in SSE mode. If you don't wish to use a sub-character, use the same ID as your fighter. On save, updates the SSE module to use the specified sub-character.
+- **Disable slippery walk anims** - When checked, disables the sped up walking animations on ice with the code `Slippery Walk Animation Speed Change [DukeItOut]`.
+- **Disable slippery dash speed** - When checked, disables the dash speed alterations on ice with code `Slippery Walk Animation Speed Change [DukeItOut]`.
 - **Alternate Slots** - IDs to use for Pokemon Trainer-styled multi-slot characters, where you click different parts of the portrait to select different fighters. Each corner can have a different ID. If you don't want to have alternate characters, keep all of them as 0xFF.
 
 ### Attributes
