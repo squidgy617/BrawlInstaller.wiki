@@ -20,6 +20,9 @@ This section lets you specify the settings for textures associated with the cosm
 - **Model Path** - The node containing any MDL0s associated with the cosmetic. Only matters for franchise icons.
 - **HD Image Path** - The relative path within your HD texture folder where you would like HD textures associated with the cosmetic to be installed.
 - **Prefix** - The first part of the name used for textures.
+- **File Prefix** - The first part of the name used for BRRES files containing textures.
+- **Suffix** - The last part of the name used for textures, following the ID.
+- **File Suffix** - The last part of the name used for BRRES files containing textures, following the ID.
 - **ID Type** - The ID used in texture names.
 - **ID Mutliplier** - How much the ID is multiplied by when the texture is named.
 - **ID Offset** - This offset is added to the ID when the texture is named. Addition happens after the multiplier is applied.
